@@ -14,7 +14,7 @@ internet cut at home still sends a phone alert within ~3 minutes. Migrated the w
 no data loss.
 `Linux` `Docker` `Tailscale` `Caddy` `Uptime Kuma` `Oracle Cloud`
 
-### 🐟 [BIG TUNA](https://github.com/yannickbigtuna-dev/BIG-TUNA): the platform behind yannickmorgans.ca
+### 🐟 [BIG TUNA](https://github.com/yannick-morgans/BIG-TUNA): the platform behind yannickmorgans.ca
 A dependency-light Node.js server that hosts my web tools, the APIs and accounts for my iOS apps, push
 notifications and an MCP server for AI agents. Deployed with Docker and a Cloudflare Tunnel; 220+ commits.
 `Node.js` `Docker` `Cloudflare Tunnel` `APNs` `MCP`
